@@ -1,6 +1,6 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/tniubn-f)
 # HW1-Markdown-Creation-and-Rendering-Practice-Template
-
+*This is a course project for AIASE2026 at NCKU. Please do not use this code for academic misconduct.*
 ## 1. 專案簡介
 本專案將一篇 IEEE 頂尖期刊論文（Deep Learning for B5G Open Radio Access Network）的核心學術貢獻，轉化為結構嚴謹、適合研究生學習的教學投影片。
 - **內容摘要**：涵蓋 B5G/6G RAN 架構演進、O-RAN 核心理念、深度學習在資源/移動性/頻譜管理的應用，以及 MLOps 的自動化部署挑戰。
